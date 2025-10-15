@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "gitrw"
+version = "1.0.0"
+description = "Rewrite Git commit dates with ease"
+authors = ["hdytrfli <me@hdytrf.li>"]
+readme = "README.md"
+license = "MIT"
+homepage = "https://github.com/hdytrfli/gitrw"
+repository = "https://github.com/hdytrfli/gitrw"
+keywords = ["git", "rewrite", "commits", "dates"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+
+[tool.poetry.group.dev.dependencies]
+bump2version = "^1.0.1"
+
+[tool.poetry.scripts]
+gitrw = "gitrw.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
